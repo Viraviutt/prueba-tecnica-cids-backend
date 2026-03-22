@@ -1,0 +1,17 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "SqlSource": "Ingrese aqui el recurso de su conexion con la base de datos."
+  },
+  "JwtSettings": {
+    "SecretKey": "UNA_CLAVE_DE_AL_MENOS_32_CARACTERES",
+    "Issuer": "TU_ISSUER",
+    "Audience": "TU_AUDIENCE"
+  }
+}

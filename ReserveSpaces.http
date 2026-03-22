@@ -1,0 +1,6 @@
+@ReserveSpaces_HostAddress = http://localhost:5190
+
+GET {{ReserveSpaces_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
